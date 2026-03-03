@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+openai
+pydantic
+python-dotenv
+pandas
+matplotlib
+numpy
+supabase
+gunicorn
+uvicorn
